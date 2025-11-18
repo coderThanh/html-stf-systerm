@@ -23,6 +23,14 @@ npx gulp
 ```
 
 ## Tailwind CSS Build
+Only run at version ^3.4.18
+
+init
+```
+npm install -D tailwindcss@3 postcss autoprefixer
+npx tailwindcss init
+```
+run build
 ```
 npm run build
 npm run watch

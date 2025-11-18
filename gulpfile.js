@@ -32,10 +32,10 @@ gulp.task('serve', () => {
   })
 
   // custome code
-  gulp.watch('8pm-assest/css/**/*.css').on('change', () => {
+  gulp.watch('css/**/*.css').on('change', () => {
     server.reload()
   })
-  gulp.watch('8pm-assest/js/**/*.js').on('change', () => {
+  gulp.watch('js/**/*.js').on('change', () => {
     server.reload()
   })
 

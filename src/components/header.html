@@ -1,57 +1,70 @@
 <!-- Header Start -->
 <header class="main-header">
   <div class="header-sticky">
-    <nav class="navbar navbar-expand-lg">
-      <div class="container tw-gap-y-[10px]">
-        <!-- Logo Start -->
-        <a class="navbar-brand" href="/">
-          <img src="8pm-assest/images/logo/logo-dark.png" alt="Logo" class="tw-h-[60px]">
-        </a>
-        <!-- Logo End -->
-        <!-- Main Menu Start -->
-        <div class="collapse navbar-collapse main-menu">
-          <div class="nav-menu-wrapper">
-            <ul class="navbar-nav mr-auto" id="menu">
-              <li class="nav-item submenu"><a class="nav-link" href="/#product">Sản phẩm</a>
-                <ul class="sub-menu">
-                  <li class="nav-item"><a class="nav-link" href="/#">Máy trợ thính đặt trong ống tai</a></li>
-                  <li class="nav-item"><a class="nav-link" href="/#">Máy thợ thính WowNice</a></li>
-                  <li class="nav-item"><a class="nav-link" href="/#"> Máy trợ thính làm theo yêu cầu</a></li>
-                </ul>
-              </li>
-              <li class="nav-item"><a class="nav-link" href="/#benefit">Lợi ích</a></li>
-              <li class="nav-item"><a class="nav-link" href="/#story">Câu chuyện</a></li>
-              <li class="nav-item "><a class="nav-link" href="/#blog">Kiến thức</a>
-              </li>
-              <li class="nav-item"><a class="nav-link" href="/#contact">Liên hệ</a></li>
-              <li class="nav-item highlighted-menu"><a class="nav-link" href="/#test">Kiểm tra thính lực</a>
-              </li>
-            </ul>
-          </div>
-          <!-- Button Translate Start -->
-          <div class="tw-mr-[10px]"> @@include('components/translate/button-translate.html') </div>
-          <!-- Button Translate End -->
-          <!-- Let’s Start Button Start -->
-          <div class="header-btn d-inline-flex">
-            <a href="/#test" class="btn-default">Kiểm tra thính lực</a>
-          </div>
-          <!-- Let’s Start Button End -->
+    <!-- Navbar top -->
+    <div class="navbar-top">
+      <div class="container ">
+        <div class="navbar-top_socials">
+          <a href="#" class="navbar-top_socials-item">
+            <div class="icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M19 4a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3zm1 3.328-7.341 6.425a1 1 0 0 1-1.22.075l-.098-.075L4 7.329V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1zM18.48 6H5.518L12 11.671z" />
+              </svg>
+            </div>
+            <span>Email: info@example.com</span>
+          </a>
         </div>
-        <!-- Main Menu End -->
-        <div class="tw-flex tw-items-center tw-gap-[10px] lg:tw-hidden">
-          <!-- Let’s Start Button Start -->
-          <div class="header-btn tw-leading-[1]">
-            <a href="/#test" class="btn-default">Kiểm tra <span class="">thính lực</span></a>
+      </div>
+    </div>
+    <nav class="navbar ">
+      <div class="container max-sm:tw-p-0">
+        <div class="navbar_inner">
+          <!-- Navbar desktop -->
+          <div class="navbar-desktop">
+            <!-- Logo Start -->
+            <a class="navbar-brand md:tw-hidden tw-p-[10px_20px]" href="/">
+              <img src="public/img/config/logo.png" alt="Logo" class="tw-h-[40px]">
+            </a>
+            <!-- Logo End -->
+            <!-- Main Menu Start -->
+            <div class="main-menu max-md:tw-hidden">
+              <ul class="navbar-main navbar-nav">
+                <li class="nav-item"><a class=" nav-link active" href="/">Home page</a></li>
+                <li class="nav-item"><a class=" nav-link" href="#">About us</a></li>
+                <li class="nav-item"><a class=" nav-link" href="#">Services</a></li>
+                <li class="nav-item"><a class=" nav-link" href="#">Solutions</a></li>
+                <li class="nav-item"><a class=" nav-link" href="#">Contact us</a></li>
+              </ul>
+            </div>
+            <!-- Main Menu End -->
+            <div class="tw-p-[10px] md:tw-hidden">
+              <div class="navbar-toggle">
+                <button class="navbar-btn-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                  aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                  <div class="icon-menu-line"></div>
+                  <div class="icon-menu-line"></div>
+                  <div class="icon-menu-line"></div>
+                </button>
+              </div>
+            </div>
           </div>
-          <!-- Let’s Start Button End -->
-          <!-- Button Translate Start -->
-          <div class=""> @@include('components/translate/button-translate.html') </div>
-          <!-- Button Translate End -->
-          <div class="navbar-toggle"></div>
+          <!-- Navbar mobile -->
+          <div class="md:tw-hidden">
+            <div class="mobile-menu collapse   navbar-collapse" id="navbarNav">
+              <ul class="navbar-mobile navbar-nav">
+                <li class="nav-item"><a class=" nav-link active" href="/">Home page</a></li>
+                <li class="nav-item"><a class=" nav-link" href="#">About us</a></li>
+                <li class="nav-item"><a class=" nav-link" href="#">Services</a></li>
+                <li class="nav-item"><a class=" nav-link" href="#">Solutions</a></li>
+                <li class="nav-item"><a class=" nav-link" href="#">Contact us</a></li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </nav>
-    <div class="responsive-menu"></div>
   </div>
 </header>
 <!-- Header End -->
