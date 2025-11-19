@@ -1,11 +1,13 @@
-# nestro
-Nestro HTML Template
+# Welcome
+HTML Template for STF System
 
-## Github
-```
-git remote add origin https://github.com/coderThanh/hearing-aid-2.git
-git push -u origin main
-```
+## How to use HTML Template for STF System
+Copy files 
+- css/
+- js/
+- public/
+- index.html
+
 
 ### Run both Gulp and Tailwind watch simultaneously
 ```
@@ -35,13 +37,16 @@ run build
 npm run build
 npm run watch
 ```
-input css: pt-theme-child/styles/tailwind.css
-output css: pt-theme-child/styles/tailwind-output.css
+input css: css/tailwind.css
+output css: css/tailwind-output.css
 
 ## Github
 ```
+echo "# html-stf-systerm" >> README.md
+git init
+git add README.md
 git commit -m "first commit"
 git branch -M main
-git remote add origin https://github.com/coderThanh/hearing-aid.git
+git remote add origin https://github.com/coderThanh/html-stf-systerm.git
 git push -u origin main
 ```
