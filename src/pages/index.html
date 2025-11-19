@@ -1,10 +1,13 @@
-@@include('components/root-start.html')
-@@include('components/header.html')
+@@include('components/root-start.html') @@include('components/header.html') <!--  -->
 <div class="sm:tw-pt-[15px]"></div>
-@@include('components/home/hero.html')
-<div class="tw-pt-[30px]"></div>
-@@include('components/home/about.html')
-@@include('components/home/content.html')
-<div class="tw-pt-[px]"></div>
-@@include('components/footer.html')
-@@include('components/root-end.html')
+<div class="container  tw-px-0 ">
+    <div class="tw-grid tw-grid-cols-1 tw-gap-[40px_30px] lg:tw-grid-cols-[7fr_3fr]  ">
+        <div class="tw-overflow-hidden"> @@include('components/home/hero.html') <div class="tw-pt-[30px]"></div>
+            @@include('components/home/about.html') </div>
+        <div>
+            <div class="tw-sticky tw-top-[15px]"> @@include('components/home/blog.html') </div>
+        </div>
+    </div>
+</div>
+<div class="tw-pt-[45px]"></div>
+<!--  --> @@include('components/footer.html') @@include('components/root-end.html')

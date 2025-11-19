@@ -106,8 +106,29 @@
   --tw-contain-style:  
 }
 
+.tw-sticky {
+  position: sticky
+}
+
+.tw-top-\[15px\] {
+  top: 15px
+}
+
+.tw-mx-0 {
+  margin-left: 0px;
+  margin-right: 0px
+}
+
 .tw-mt-\[20px\] {
   margin-top: 20px
+}
+
+.tw-mb-\[20px\] {
+  margin-bottom: 20px
+}
+
+.tw-mt-\[14px\] {
+  margin-top: 14px
 }
 
 .tw-grid {
@@ -120,6 +141,18 @@
 
 .tw-h-\[40px\] {
   height: 40px
+}
+
+.tw-w-full {
+  width: 100%
+}
+
+.tw-max-w-full {
+  max-width: 100%
+}
+
+.tw-max-w-\[600px\] {
+  max-width: 600px
 }
 
 .tw-grid-cols-1 {
@@ -144,6 +177,16 @@
   margin-bottom: calc(10px * var(--tw-space-y-reverse))
 }
 
+.tw-space-y-\[30px\] > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(30px * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(30px * var(--tw-space-y-reverse))
+}
+
+.tw-overflow-hidden {
+  overflow: hidden
+}
+
 .tw-p-0 {
   padding: 0px
 }
@@ -160,6 +203,11 @@
   padding: 10px 20px
 }
 
+.tw-px-0 {
+  padding-left: 0px;
+  padding-right: 0px
+}
+
 .tw-pt-0 {
   padding-top: 0px
 }
@@ -174,6 +222,14 @@
 
 .tw-pt-\[px\] {
   padding-top: px
+}
+
+.tw-text-3 {
+  font-size: var(--size-3)
+}
+
+.tw-font-medium {
+  font-weight: 500
 }
 
 .tw-ordinal {
@@ -218,5 +274,35 @@
 
   .md\:tw-grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  .md\:tw-grid-cols-\[8fr_4fr\] {
+    grid-template-columns: 8fr 4fr
+  }
+
+  .md\:tw-grid-cols-\[9fr_3fr\] {
+    grid-template-columns: 9fr 3fr
+  }
+
+  .md\:tw-grid-cols-\[1fr_400px\] {
+    grid-template-columns: 1fr 400px
+  }
+
+  .md\:tw-grid-cols-\[800px_1fr\] {
+    grid-template-columns: 800px 1fr
+  }
+
+  .md\:tw-grid-cols-\[6fr_3fr\] {
+    grid-template-columns: 6fr 3fr
+  }
+
+  .md\:tw-grid-cols-\[7fr_3fr\] {
+    grid-template-columns: 7fr 3fr
+  }
+}
+
+@media (min-width: 992px) {
+  .lg\:tw-grid-cols-\[7fr_3fr\] {
+    grid-template-columns: 7fr 3fr
   }
 }
