@@ -92,6 +92,46 @@ h6 {
     background: rgb(var(--bg)/ 8%);
 }
 
+/* Block - Button */
+.btn {
+    --btn-color: var(--color-primary);
+    --btn-color-hover: var(--color-primary);
+    --btn-bg-color: var(--color-primary);
+    --btn-bg-color-hover: var(--color-primary);
+    --btn-border-color: var(--color-primary);
+    --btn-border-color-hover: var(--color-primary);
+
+    display: inline-flex;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    color: rgb(var(--btn-color));
+}
+
+.btn:hover {
+    color: rgb(var(--btn-color-hover));
+}
+
+.btn-type-text-undeline.btn-color-opposite {
+    --btn-color: var(--color-text-title);
+    --btn-color-hover: var(--color-primary);
+}
+
+.btn .material-symbols-outlined {
+    font-size: 1.2em;
+}
+
+.btn.btn-type-text-undeline {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    text-align: left;
+}
+
+.btn-type-text-undeline .btn_text {
+    text-decoration: underline 1px;
+    text-underline-offset: 3px;
+}
 
 /* Responsive ---------------- */
 @media only screen and (min-width: 1025px) and (max-width: 1600px) {}
@@ -104,6 +144,7 @@ h6 {
         --size-ratio: 1.16;
         --size-small: 13px;
         --size-small-a: 12px;
+        --swiper-navigation-size: 25px;
     }
 }
 
